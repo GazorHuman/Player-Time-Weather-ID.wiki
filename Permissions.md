@@ -14,7 +14,7 @@ Permission `ptw.status` diperlukan agar command apa pun dari plugin dapat berfun
 
 | permission      | commands                          |
 |:----------------|:---------------------------------:|
-| ptw.*           | _semua_ (lihat [Known Issues](https://github.com/JadedDragoon/Player-Time-Weather/wiki/Permissions#known-issues))        |
+| ptw.*           | _semua_ (lihat [Masalah Permission](https://github.com/GazorHuman/Player-Time-Weather-ID/wiki/Permissions#Masalah-Permission))        |
 | ptw.status      | /ptw & /ptw status _(dibutuhkan)_ |
 | ptw.tset        | /ptw tset                         |
 | ptw.rtset       | /ptw rtset                        |
@@ -24,7 +24,7 @@ Permission `ptw.status` diperlukan agar command apa pun dari plugin dapat berfun
 | ptw.wsync       | /ptw wsync                        |
 
 
-## Known Issues
+## Masalah Permission
 * *Untuk Plugin* *bPermissions* & *GroupManager*
   * Permission global `ptw.*` tidak berfungsi sebagaimana mestinya. Ini menonaktifkan semua perintah seperti yang diharapkan tetapi kemudian tidak dapat ditimpa untuk mengizinkan perintah satu per satu. Saya tidak tahu apakah ini adalah masalah dengan plugin ini atau masalah dengan SuperPerms yang mendasarinya di bukkit/spigot. 
   * **Solusi**: meniadakan izin perintah tertentu secara global... kemudian mengizinkannya kembali dalam konteks tertentu sesuai kebutuhan
