@@ -19,7 +19,7 @@ _**Commands yang hanya bisa di jalankan oleh player di dalam game.**_
 - bentuk time 24 jam, antara `00:00` sampai `24:00`
 - bentuk peridoe time seperti `morning`, `day`, `noon`, or `night`
 
-Untuk mengetahui lebih lanjut silahkan menuju [Time Values & Formats](https://github.com/GazorHuman/Player-Time-Weather-ID/wiki/Time-Values-&-Formats).
+Untuk mengetahui lebih lanjut silahkan menuju [Nilai Waktu & Format](https://github.com/GazorHuman/Player-Time-Weather-ID/wiki/Nilai-Waktu-&-Format).
 ***
 ### /ptw rtset
 **Deskripsi**: Mengubah time di world kamu. Time Berjalan. \
